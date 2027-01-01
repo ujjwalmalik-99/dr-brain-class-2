@@ -1,0 +1,848 @@
+# word | meaning | kind
+# kind: thing, idea, doing, how, small, number, time, colour. Wrong answers come from words of the same kind.
+# The child learns from the top to the bottom. Write new words at the end, then nobody loses his place.
+meal | भोजन | thing
+yawn | जम्हाई लेना | doing
+age | उम्र | idea
+cool | थोड़ा ठंडा | how
+blacksmith | लोहार | thing
+courtyard | आँगन | thing
+sun | सूरज | thing
+eat | खाना खाना | doing
+always | हमेशा | small
+street | गली | thing
+hill | पहाड़ी | thing
+small | छोटा | how
+breathe | साँस लेना | doing
+house | घर | thing
+forehead | माथा | thing
+husband | पति | thing
+warm | हल्का गरम | how
+one | एक | number
+dog | कुत्ता | thing
+food | खाना | thing
+squirrel | गिलहरी | thing
+chew | चबाना | doing
+head | सिर | thing
+valley | घाटी | thing
+never | कभी नहीं | small
+yes | हाँ | small
+sparrow | गौरैया | thing
+mother | माँ | thing
+truth | सच | idea
+lunch | दोपहर का खाना | thing
+book | किताब | thing
+swallow | निगलना | doing
+fruit | फल | thing
+bird | चिड़िया | thing
+crossroads | चौराहा | thing
+high | ऊँचा | how
+sleep | सोना | doing
+drain | नाली | thing
+shirt | कमीज़ | thing
+lick | चाटना | doing
+sometimes | कभी-कभी | small
+island | टापू | thing
+low | नीचा | how
+night | रात | time
+fever | बुखार | thing
+wife | पत्नी | thing
+lie | झूठ | idea
+boil | उबालना | doing
+corner | कोना | thing
+I | मैं | small
+village | गाँव | thing
+dinner | रात का खाना | thing
+tall | लंबे कद का | how
+sit | बैठना | doing
+eagle | बाज़ | thing
+fry | तलना | doing
+spoon | चम्मच | thing
+goldsmith | सुनार | thing
+eyebrow | भौंह | thing
+window | खिड़की | thing
+star | तारा | thing
+short | छोटे कद का | how
+shore | किनारा | thing
+farmer | किसान | thing
+brick | ईंट | thing
+often | अक्सर | small
+roast | भूनना | doing
+crocodile | मगरमच्छ | thing
+wide | चौड़ा | how
+buttermilk | छाछ | thing
+mistake | गलती | idea
+bake | सेंकना | doing
+thin | पतला | how
+gate | फाटक | thing
+cap | टोपी | thing
+wave | लहर | thing
+walk | चलना | doing
+fisherman | मछुआरा | thing
+pour | डालना | doing
+trousers | पतलून | thing
+soon | बहुत जल्द | small
+narrow | सँकरा | how
+apple | सेब | thing
+nephew | भतीजा | thing
+cream | मलाई | thing
+mix | मिलाना | doing
+we | हम | small
+dream | सपना | idea
+cloud | बादल | thing
+fence | बाड़ | thing
+eyelid | पलक | thing
+waterfall | झरना | thing
+vulture | गिद्ध | thing
+cough | खाँसी | thing
+then | तब | small
+thick | मोटा | how
+mat | चटाई | thing
+mongoose | नेवला | thing
+milk | दूध | thing
+jump | कूदना | doing
+roof | छत | thing
+paper | कागज़ | thing
+face | चेहरा | thing
+stir | चम्मच से हिलाना | doing
+shop | दुकान | thing
+bad | बुरा | how
+cheese | पनीर | thing
+niece | भतीजी | thing
+flat | चपटा | how
+grind | पीसना | doing
+blue | नीला | colour
+lake | झील | thing
+goat | बकरी | thing
+chin | ठोड़ी | thing
+fair | मेला | thing
+joy | खुशी | idea
+serve | परोसना | doing
+straight | सीधा | how
+evening | शाम | time
+read | पढ़ना | doing
+duck | बतख | thing
+before | से पहले | small
+three | तीन | number
+postman | डाकिया | thing
+carpet | कालीन | thing
+brother | भाई | thing
+fill | भरना | doing
+jaggery | गुड़ | thing
+wind | हवा | thing
+my | मेरा | small
+desert | रेगिस्तान | thing
+sorrow | दुख | idea
+zoo | चिड़ियाघर | thing
+cold | ठंडा | how
+spill | गिराना | doing
+crooked | टेढ़ा | how
+turban | पगड़ी | thing
+swan | हंस | thing
+after | के बाद | small
+sweep | झाड़ू लगाना | doing
+banana | केला | thing
+room | कमरा | thing
+cave | गुफा | thing
+smooth | चिकना | how
+speak | बोलना | doing
+pickle | अचार | thing
+cousin | चचेरा भाई | thing
+mattress | गद्दा | thing
+ear | कान | thing
+wipe | पोंछना | doing
+fear | डर | idea
+pain | दर्द | thing
+throat | गला | thing
+scorpion | बिच्छू | thing
+hospital | अस्पताल | thing
+rough | खुरदुरा | how
+between | बीच में | small
+labourer | मज़दूर | thing
+fold | मोड़ना | doing
+see | देखना | doing
+old | पुराना | how
+monkey | बंदर | thing
+five | पाँच | number
+rock | चट्टान | thing
+cobbler | मोची | thing
+hang | लटकाना | doing
+cuckoo | कोयल | thing
+quilt | रज़ाई | thing
+meat | मांस | thing
+son | बेटा | thing
+loose | ढीला | how
+sew | सिलना | doing
+anger | गुस्सा | idea
+rice | चावल | thing
+post office | डाकघर | thing
+above | ऊपर | small
+stream | पानी की छोटी धारा | thing
+stairs | सीढ़ियाँ | thing
+parents | माता-पिता | thing
+our | हमारा | small
+lightning | आसमान की बिजली | thing
+chest | छाती | thing
+ink | स्याही | thing
+snail | घोंघा | thing
+tight | कसा हुआ | how
+knit | बुनना | doing
+scarf | दुपट्टा | thing
+today | आज | time
+corn | मक्का | thing
+police station | थाना | thing
+cry | रोना | doing
+grapes | अंगूर | thing
+slow | धीमा | how
+luck | किस्मत | idea
+sweeper | सफ़ाई करने वाला | thing
+lift | उठाना | doing
+below | नीचे | small
+broken | टूटा हुआ | how
+spring | बसंत | thing
+carry | ले जाना | doing
+crane | सारस | thing
+dance | नाचना | doing
+cot | चारपाई | thing
+road | सड़क | thing
+that | वह | small
+gram | चना | thing
+autumn | पतझड़ | thing
+in front of | के सामने | small
+torn | फटा हुआ | how
+court | अदालत | thing
+drag | घसीटना | doing
+neighbour | पड़ोसी | thing
+habit | आदत | idea
+mouth | मुँह | thing
+river | नदी | thing
+hit | मारना | doing
+elbow | कोहनी | thing
+singer | गायक | thing
+sad | दुखी | how
+rotten | सड़ा हुआ | how
+lock | ताला | thing
+fly | उड़ना | doing
+slippers | चप्पल | thing
+beat | पीटना | doing
+beside | बगल में | small
+barley | जौ | thing
+rainy season | बरसात | thing
+sleeve | आस्तीन | thing
+promise | वादा | idea
+cradle | पालना | thing
+library | पुस्तकालय | thing
+stale | बासी | how
+parrot | तोता | thing
+slap | थप्पड़ मारना | doing
+wound | घाव | thing
+around | चारों ओर | small
+worm | कीड़ा | thing
+mustard | सरसों | thing
+tiger | बाघ | thing
+rooster | मुर्गा | thing
+pinch | चिकोटी काटना | doing
+guest | मेहमान | thing
+hungry | भूखा | how
+spicy | मसालेदार | how
+secret | राज़ | idea
+mountain | पहाड़ | thing
+weather | मौसम | thing
+fall | गिरना | doing
+yesterday | बीता हुआ कल | time
+flour | आटा | thing
+wrist | कलाई | thing
+scratch | खुजलाना | doing
+or | या | small
+drawer | दराज़ | thing
+grandfather | दादा | thing
+playground | खेल का मैदान | thing
+seven | सात | number
+thunder | बादल की गरज | thing
+through | के आर-पार | small
+tasty | स्वाद वाला | how
+tickle | गुदगुदी करना | doing
+dancer | नाचने वाला | thing
+tongue | जीभ | thing
+guava | अमरूद | thing
+bowl | कटोरी | thing
+idea | ख्याल | idea
+hug | गले लगाना | doing
+enemy | दुश्मन | thing
+turmeric | हल्दी | thing
+town | कस्बा | thing
+clock | घड़ी | thing
+bright | चमकीला | how
+go | जाना | doing
+handkerchief | रूमाल | thing
+candle | मोमबत्ती | thing
+yellow | पीला | colour
+ox | बैल | thing
+poem | कविता | thing
+dirty | गंदा | how
+hail | ओले | thing
+kiss | चूमना | doing
+palm | हथेली | thing
+without | के बिना | small
+woodpecker | कठफोड़वा | thing
+shake | हिलाना | doing
+temple | मंदिर | thing
+in | में | small
+dim | धुंधला | how
+tree | पेड़ | thing
+coriander | धनिया | thing
+news | खबर | idea
+dew | ओस | thing
+broom | झाड़ू | thing
+take | लेना | doing
+bend | झुकना | doing
+writer | लेखक | thing
+bear | भालू | thing
+building | इमारत | thing
+noisy | शोर वाला | how
+watermelon | तरबूज | thing
+because | क्योंकि | small
+lantern | लालटेन | thing
+nine | नौ | number
+wet | गीला | how
+cumin | जीरा | thing
+turn | मुड़ना | doing
+medicine | दवा | thing
+stranger | अजनबी | thing
+washerman | धोबी | thing
+peacock | मोर | thing
+close | बंद करना | doing
+snow | गिरती हुई बर्फ | thing
+wool | ऊन | thing
+tower | मीनार | thing
+quiet | शांत | how
+poet | कवि | thing
+roll | लुढ़कना | doing
+noise | शोर | idea
+waist | कमर | thing
+if | अगर | small
+slide | फिसलना | doing
+busy | व्यस्त | how
+under | के नीचे | small
+cockroach | तिलचट्टा | thing
+flood | बाढ़ | thing
+clove | लौंग | thing
+gloves | दस्ताने | thing
+calf | बछड़ा | thing
+crawl | घुटनों के बल चलना | doing
+hard | सख़्त | how
+silence | चुप्पी | idea
+church | गिरजाघर | thing
+flower | फूल | thing
+lid | ढक्कन | thing
+only | सिर्फ़ | small
+uncle | चाचा | thing
+pillow | तकिया | thing
+free | आज़ाद | how
+creep | रेंगना | doing
+sell | बेचना | doing
+cardamom | इलायची | thing
+cheek | गाल | thing
+picture | तस्वीर | thing
+month | महीना | time
+hop | फुदकना | doing
+earthquake | भूकंप | thing
+cheap | सस्ता | how
+also | भी | small
+joke | चुटकुला | idea
+rabbit | खरगोश | thing
+bandage | पट्टी | thing
+twin | जुड़वाँ | thing
+sieve | छलनी | thing
+painter | चित्रकार | thing
+thigh | जाँघ | thing
+chase | पीछा करना | doing
+statue | मूर्ति | thing
+firefly | जुगनू | thing
+bread | रोटी | thing
+boat | नाव | thing
+root | जड़ | thing
+heat | गर्मी | thing
+clean | साफ़ करना | doing
+kitten | बिल्ली का बच्चा | thing
+costly | महँगा | how
+coconut | नारियल | thing
+escape | बच निकलना | doing
+black pepper | काली मिर्च | thing
+heavy | भारी | how
+reach | पहुँचना | doing
+many | बहुत सारे | small
+down | नीचे की ओर | small
+safe | सुरक्षित | how
+railway track | रेल की पटरी | thing
+cotton | रुई | thing
+bride | दुल्हन | thing
+riddle | पहेली | idea
+enter | अंदर आना | doing
+mint | पुदीना | thing
+throw | फेंकना | doing
+moonlight | चाँदनी | thing
+few | थोड़े से | small
+dangerous | खतरनाक | how
+shoulder | कंधा | thing
+rolling pin | बेलन | thing
+leave | छोड़ना | doing
+bedsheet | चादर | thing
+ankle | टखना | thing
+eleven | ग्यारह | number
+player | खिलाड़ी | thing
+baby | छोटा बच्चा | thing
+seed | बीज | thing
+magic | जादू | idea
+bullock cart | बैलगाड़ी | thing
+kind | दयालु | how
+return | लौटना | doing
+sunrise | सूरज का निकलना | thing
+bridegroom | दूल्हा | thing
+empty | खाली | how
+every | हर एक | small
+cashew | काजू | thing
+tongs | चिमटा | thing
+follow | पीछे चलना | doing
+push | धक्का देना | doing
+chick | चूज़ा | thing
+curd | दही | thing
+patient | मरीज़ | thing
+ship | पानी का जहाज़ | thing
+there | वहाँ | small
+grasshopper | टिड्डा | thing
+sunset | सूरज का डूबना | thing
+pan | कड़ाही | thing
+trick | चाल | idea
+cruel | बेरहम | how
+meet | मिलना | doing
+heel | एड़ी | thing
+Monday | सोमवार | time
+journey | सफ़र | thing
+bring | लाना | doing
+silk | रेशम | thing
+sour | खट्टा | how
+send | भेजना | doing
+honest | ईमानदार | how
+both | दोनों | small
+hunter | शिकारी | thing
+raisin | किशमिश | thing
+potato | आलू | thing
+table | मेज़ | thing
+donkey | गधा | thing
+air | हवा | thing
+get | पाना | doing
+white | सफ़ेद | colour
+traveller | मुसाफ़िर | thing
+rose | गुलाब | thing
+potter | कुम्हार | thing
+greedy | लालची | how
+price | दाम | idea
+housefly | मक्खी | thing
+walnut | अखरोट | thing
+grindstone | चक्की | thing
+letter | चिट्ठी | thing
+borrow | उधार लेना | doing
+another | एक और | small
+ask | पूछना | doing
+ant | चींटी | thing
+bush | झाड़ी | thing
+widow | विधवा | thing
+thirteen | तेरह | number
+proud | घमंडी | how
+lamb | मेमना | thing
+lend | उधार देना | doing
+girl | लड़की | thing
+rest | आराम | idea
+outside | बाहर | small
+pay | पैसे चुकाना | doing
+nothing | कुछ भी नहीं | small
+passenger | सवारी | thing
+salty | नमकीन | how
+toe | पैर की उँगली | thing
+date | तारीख | thing
+shy | शर्मीला | how
+hand | हाथ | thing
+priest | पुजारी | thing
+creeper | बेल | thing
+leather | चमड़ा | thing
+curtain | पर्दा | thing
+saw | आरी | thing
+spend | खर्च करना | doing
+orphan | अनाथ | thing
+help | मदद करना | doing
+peace | शांति | idea
+onion | प्याज | thing
+save | बचाना | doing
+luggage | सामान | thing
+foolish | मूर्ख | how
+health | सेहत | thing
+louse | जूँ | thing
+what | क्या | small
+something | कोई चीज़ | small
+wrong | गलत | how
+salt | नमक | thing
+steal | चुराना | doing
+sugarcane | गन्ना | thing
+axe | कुल्हाड़ी | thing
+sunflower | सूरजमुखी | thing
+wise | समझदार | how
+bud | कली | thing
+fox | लोमड़ी | thing
+merchant | व्यापारी | thing
+want | चाहना | doing
+war | युद्ध | idea
+choose | चुनना | doing
+cub | शेर का बच्चा | thing
+map | नक्शा | thing
+soap | साबुन | thing
+brain | दिमाग | thing
+belt | कमर का पट्टा | thing
+everyone | सब लोग | small
+elder | बुज़ुर्ग | thing
+famous | मशहूर | how
+beetroot | चुकंदर | thing
+petal | पंखुड़ी | thing
+thumb | अंगूठा | thing
+change | बदलना | doing
+break | तोड़ना | doing
+try | कोशिश करना | doing
+Wednesday | बुधवार | time
+difficult | मुश्किल | how
+mosquito | मच्छर | thing
+gun | बंदूक | thing
+lesson | पाठ | thing
+healthy | तंदुरुस्त | how
+nobody | कोई नहीं | small
+spade | फावड़ा | thing
+victory | जीत | idea
+where | कहाँ | small
+earring | कान की बाली | thing
+cart | गाड़ी | thing
+stem | तना | thing
+sand | रेत | thing
+use | इस्तेमाल करना | doing
+turnip | शलगम | thing
+bald | गंजा | how
+soldier | सैनिक | thing
+weaver | जुलाहा | thing
+need | ज़रूरत होना | doing
+fist | मुट्ठी | thing
+myself | मैं खुद | small
+beak | चोंच | thing
+sword | तलवार | thing
+start | शुरू करना | doing
+bark | पेड़ की छाल | thing
+like | पसंद करना | doing
+dumb | गूँगा | how
+mare | घोड़ी | thing
+defeat | हार | idea
+fifteen | पंद्रह | number
+sheep | भेड़ | thing
+poor | गरीब | how
+hate | नफ़रत करना | doing
+ginger | अदरक | thing
+comb | कंघी | thing
+student | छात्र | thing
+bottle gourd | लौकी | thing
+sickle | हँसिया | thing
+woman | औरत | thing
+alone | अकेला | how
+bamboo | बाँस | thing
+which | कौन सा | small
+smoke | धुआँ | thing
+life | ज़िंदगी | idea
+arrow | तीर | thing
+forget | भूलना | doing
+teach | सिखाना | doing
+beard | दाढ़ी | thing
+headache | सिर दर्द | thing
+afraid | डरा हुआ | how
+mud | कीचड़ | thing
+why | क्यों | small
+bitter gourd | करेला | thing
+remember | याद करना | doing
+answer | जवाब | thing
+shepherd | चरवाहा | thing
+weak | कमज़ोर | how
+plough | हल | thing
+feather | पंख | thing
+understand | समझना | doing
+bat | चमगादड़ | thing
+Friday | शुक्रवार | time
+banyan | बरगद | thing
+oil | तेल | thing
+draw | चित्र बनाना | doing
+brown | भूरा | colour
+whose | किसका | small
+surprised | हैरान | how
+bow | धनुष | thing
+bag | थैला | thing
+leader | नेता | thing
+believe | यकीन करना | doing
+death | मौत | idea
+crown | ताज | thing
+jasmine | चमेली | thing
+hope | उम्मीद करना | doing
+ready | तैयार | how
+jackfruit | कटहल | thing
+together | एक साथ | small
+stomach | पेट | thing
+ladder | लकड़ी की सीढ़ी | thing
+seventeen | सत्रह | number
+round | गोल | how
+coin | सिक्का | thing
+shield | ढाल | thing
+sailor | नाविक | thing
+pray | प्रार्थना करना | doing
+moustache | मूँछ | thing
+all | सब | small
+live | रहना | doing
+late | देर से | how
+language | भाषा | idea
+god | भगवान | thing
+marigold | गेंदा | thing
+radish | मूली | thing
+quickly | जल्दी से | small
+claw | पंजा | thing
+pond | तालाब | thing
+worship | पूजा करना | doing
+plum | आलूबुखारा | thing
+crab | केकड़ा | thing
+friend | दोस्त | thing
+shout | चिल्लाना | doing
+early | जल्दी | how
+drum | ढोल | thing
+crop | फसल | thing
+peach | आड़ू | thing
+slowly | धीरे से | small
+sentence | वाक्य | idea
+whisper | फुसफुसाना | doing
+tear | आँसू | thing
+think | सोचना | doing
+wrestler | पहलवान | thing
+buffalo | भैंस | thing
+chain | ज़ंजीर | thing
+same | एक जैसा | how
+brave | बहादुर | how
+sneeze | छींक | thing
+talk | बात करना | doing
+umbrella | छाता | thing
+flute | बाँसुरी | thing
+pearl | मोती | thing
+spider | मकड़ी | thing
+grain | अनाज | thing
+pear | नाशपाती | thing
+garden | बगीचा | thing
+quarrel | झगड़ना | doing
+fairy | परी | thing
+maybe | शायद | small
+half | आधा | idea
+more | ज़्यादा | small
+touch | छूना | doing
+different | अलग | how
+leg | टाँग | thing
+page | पन्ना | thing
+hive | मधुमक्खी का छत्ता | thing
+obey | कहना मानना | doing
+whole | पूरा | how
+spinach | पालक | thing
+stick | छड़ी | thing
+thank | धन्यवाद कहना | doing
+quarter | चौथाई | idea
+whistle | सीटी | thing
+straw | भूसा | thing
+tamarind | इमली | thing
+sweat | पसीना | thing
+welcome | स्वागत है | small
+doll | गुड़िया | thing
+nineteen | उन्नीस | number
+bangle | चूड़ी | thing
+invite | न्योता देना | doing
+true | सच्चा | how
+tired | थका हुआ | how
+Sunday | रविवार | time
+ice | बर्फ | thing
+cage | पिंजरा | thing
+shopkeeper | दुकानदार | thing
+giant | राक्षस | thing
+rhinoceros | गैंडा | thing
+dung | गोबर | thing
+owner | मालिक | thing
+kick | लात मारना | doing
+light | रोशनी | thing
+world | दुनिया | thing
+handle | हत्था | thing
+diamond | हीरा | thing
+double | दोगुना | idea
+visit | मिलने जाना | doing
+pill | दवा की गोली | thing
+now | अभी | small
+false | झूठा | how
+balloon | गुब्बारा | thing
+custard apple | शरीफ़ा | thing
+lose | हारना | doing
+north | उत्तर दिशा | small
+celebrate | त्योहार मनाना | doing
+pebble | कंकड़ | thing
+king | राजा | thing
+frog | मेंढक | thing
+ripe | पका हुआ | how
+dig | खोदना | doing
+dead | मरा हुआ | how
+leopard | तेंदुआ | thing
+firecracker | पटाखा | thing
+foot | पैर | thing
+ghost | भूत | thing
+pair | जोड़ा | idea
+south | दक्षिण दिशा | small
+helper | मददगार | thing
+sow | बोना | doing
+garbage | कचरा | thing
+voice | आवाज़ | thing
+litchi | लीची | thing
+alive | ज़िंदा | how
+hide | छिपना | doing
+clay | चिकनी मिट्टी | thing
+pumpkin | कद्दू | thing
+pluck | तोड़ लेना | doing
+kite | पतंग | thing
+favourite | सबसे पसंदीदा | how
+grow | बढ़ना | doing
+fog | कोहरा | thing
+very | बहुत | small
+sharp | नुकीला | how
+east | पूरब | small
+number | संख्या | idea
+marble | कंचा | thing
+horn | सींग | thing
+vinegar | सिरका | thing
+burn | जलना | doing
+copper | ताँबा | thing
+bathe | नहाना | doing
+nest | घोंसला | thing
+useful | काम का | how
+breath | साँस | thing
+clown | जोकर | thing
+cobweb | मकड़ी का जाला | thing
+blow | फूँकना | doing
+jewel | गहना | thing
+summer | गर्मी का मौसम | time
+jackal | सियार | thing
+west | पश्चिम | small
+brass | पीतल | thing
+puppet | कठपुतली | thing
+mason | राजमिस्त्री | thing
+syrup | शरबत | thing
+circle | गोला | thing
+freeze | जम जाना | doing
+weight | वज़न | idea
+useless | बेकार | how
+stove | चूल्हा | thing
+hoof | खुर | thing
+bone | हड्डी | thing
+prince | राजकुमार | thing
+breakfast | नाश्ता | thing
+earth | धरती | thing
+hut | झोपड़ी | thing
+melt | पिघलना | doing
+ash | राख | thing
+blind | अंधा | how
+thousand | हज़ार | small
+golden | सुनहरा | colour
+hundred | सौ | number
+lizard | छिपकली | thing
+call | बुलाना | doing
+lovely | प्यारा | how
+snake charmer | सपेरा | thing
+glass | काँच | thing
+rope | रस्सी | thing
+thirst | प्यास | thing
+chilli | मिर्च | thing
+float | पानी पर तैरते रहना | doing
+itching | खुजली | thing
+left | बायाँ | small
+gift | तोहफ़ा | thing
+side | तरफ़ | idea
+magician | जादूगर | thing
+lap | गोद | thing
+anklet | पायल | thing
+ugly | बदसूरत | how
+sink | डूबना | doing
+ride | सवारी करना | doing
+clever | होशियार | how
+shell | सीप | thing
+thirty | तीस | small
+milkman | दूधवाला | thing
+prize | इनाम | thing
+hyena | लकड़बग्घा | thing
+shine | चमकना | doing
+part | हिस्सा | idea
+purse | बटुआ | thing
+hunger | भूख | thing
+sleepy | नींद में | how
+build | बनाकर खड़ा करना | doing
+coal | कोयला | thing
+thread | धागा | thing
+gold | सोना | thing
+forty | चालीस | small
+drop | बूँद | thing
+repair | मरम्मत करना | doing
+tie | बाँधना | doing
+beggar | भिखारी | thing
+sorry | माफ़ करो | small
+gum | मसूड़ा | thing
+careful | सावधान | how
+fur | जानवर के नरम बाल | thing
+fort | किला | thing
+people | लोग | thing
+festival | त्योहार | thing
+fifty | पचास | small
+porter | कुली | thing
+join | जोड़ना | doing
+end | अंत | idea
+spark | चिंगारी | thing
+taste | स्वाद | thing
+wing | पंख | thing
+wild | जंगली | how
+second | दूसरा | number
+swelling | सूजन | thing
+bubble | बुलबुला | thing
+paint | रंग भरना | doing
+young | जवान | how
+work | काम करना | doing
+puppy | पिल्ला | thing
+smell | गंध | thing
+lace | फीता | thing
+almond | बादाम | thing
+wedding | शादी | thing
+pet | पालतू | how
+born | पैदा हुआ | doing
+cabbage | पत्ता गोभी | thing
+goodbye | अलविदा | small
+beginning | शुरुआत | idea
+flag | झंडा | thing
+hole | छेद | thing
+last | आखिरी | small
+heart | दिल | thing
+time | समय | time
+die | मरना | doing
+porcupine | साही | thing
+crowd | भीड़ | thing
+flame | आग की लपट | thing
+near | पास | how
+funny | मज़ाकिया | how
+iron | लोहा | thing
+jaw | जबड़ा | thing
+cook | खाना पकाना | doing
+hammer | हथौड़ा | thing
+kill | जान से मारना | doing
+trunk | सूँड | thing
+next | अगला | small
+pit | गड्ढा | thing
+hawker | फेरीवाला | thing
+peel | छिलका | thing
+art | कला | idea
+marry | शादी करना | doing
+funeral | अंतिम संस्कार | thing
+square | चौकोर | how

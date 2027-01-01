@@ -1,0 +1,485 @@
+# word: other words that mean nearly the same. They are never wrong answers for each other.
+afraid: dangerous, fear
+age: change, turn
+air: send
+alive: live
+all: every, whole
+alone: only
+answer: fill, lick, meet, return, serve, work
+around: round
+ash: change
+ask: call, draw, need, take
+autumn: fall
+axe: end
+baby: handle, small
+bad: dirty, garbage, hard, poor, rotten, sad, sorry, stale
+bag: flag, purse, steal
+bake: cook, heat
+bald: grow, turn
+balloon: fly
+bark: mouth, speak, talk
+bat: beat, cream, hit, lick, shell
+bathe: clean
+bear: carry, crop, cub, drop, fruit, kitten, lamb, pay, seed, stomach, swallow, take, twin
+beat: bat, cream, dead, defeat, drum, escape, fox, get, go, hammer, hit, kick, kill, lick, quarrel, riddle, round, shell, slap, stick, throw, tired, war, work
+beginning: root, start
+believe: hope, see, swallow, think, understand
+below: under
+belt: hit
+bend: bow, crawl, creep, double, fold, turn
+bird: chick, doll
+blind: change, dim
+blow: break, burn, die, drop, float, go, rest, send, snow, spend, stir, stream, use
+blue: dirty, down, low, sorry, spicy
+boat: ride
+boil: change, roll, turn
+bone: drum, pearl, take
+book: enter, save
+borrow: get, take
+bow: bend, stem
+bowl: pan, roll
+brain: head, hit, kill
+brass: cheek, face
+brave: weather
+bread: cabbage, scratch
+break: blow, breathe, change, dance, die, end, escape, fall, fly, freeze, get, go, ladder, lick, part, peach, rest, sink, spring, talk, turn, work, wound
+breakfast: eat
+breathe: break, bubble, live, rest, yawn
+bright: light
+bring: carry, change, draw, get, lend, return, take, work
+broken: low, rough
+broom: sweep, wipe
+brown: cook
+bubble: breathe, change, go, lift
+bud: start
+build: lock
+building: house, hut
+burn: blow, coal, eat, flame, light, shine, turn
+busy: potter, work
+cabbage: bread, lift, pinch, scratch, steal
+call: ask, cry, double, hail, lift, meet, promise, read, see, shout, table, visit
+candle: see
+cap: crown, lie, roof
+careful: close, narrow
+carry: bear, bring, cart, fly, follow, go, grow, hit, porter, return, shoulder, take, work
+cart: carry, drag, draw
+celebrate: meet
+change: age, ash, blind, boil, break, bring, bubble, clean, cloud, cook, cool, cry, die, dim, dirty, draw, drop, empty, end, fall, fill, fly, fold, freeze, get, glass, go, grow, gum, heat, hide, jump, lace, leave, lend, lift, loose, mat, melt, mix, narrow, part, ready, roll, round, sell, shake, take, think, touch, turn, warm, wet
+chase: court, dog, follow, tree
+cheek: brass, face, speak, talk
+chew: grind, gum, jaw
+chick: bird, doll
+chin: lift
+choose: draw, follow, go, sieve, take
+circle: go, lap, rope, round
+claw: round, scratch, work
+clay: mud
+clean: bathe, change, empty, fair, light, plum, soap, sweep, take, white
+clever: wise
+clock: time
+close: careful, draw, end, fill, fold, join, last, near, next, short, thick, tight, turn, warm
+cloud: change, dim, fog, hide, thunder, wet
+clown: joke
+coal: burn
+coin: mint
+cold: cool, dead, stale
+cook: bake, brown, change, fry, ready, roast
+cool: change, cold, ice, turn
+corner: head, tree, turn
+costly: price
+cotton: like
+court: chase, courtyard
+courtyard: court
+crab: head, kick
+crawl: bend, creep, go, wrestler
+cream: bat, beat, lick, shell, take
+creep: bend, crawl, go, walk
+crop: bear, eat, pinch, ready, work
+crowd: fill, meet, near, pour, push, stream
+crown: cap, head
+cry: call, change, need, shout, tear, want
+cub: bear
+dance: break, grind, heel, hoof, kick
+dangerous: afraid, fear, wild
+date: see
+dead: beat, cold, death, die, late, short, tired
+death: dead, die, end, last
+defeat: beat, down, jewel, kill, shell
+desert: fly, leave
+die: blow, break, change, dead, death, fall, go, turn
+difficult: hard, rough, tall, tight
+dig: grind, lift, root, spade, take, understand, work
+dim: blind, change, cloud, dumb, fog, slow, thunder, wet
+dirty: bad, blue, change, garbage, mud
+dog: chase, follow, heel, tree
+doll: bird, chick
+double: bend, call, go, hit, work
+down: blue, defeat, eat, kill, low, weak
+drag: cart, draw, go, sweep
+drain: eat, empty
+draw: ask, bring, cart, change, choose, close, drag, get, go, kill, knit, milk, need, pluck, quarter, take, thin, thread, tie
+drop: bear, blow, change, eat, fall, flag, forget, hang, jump, lose, pay, pearl, pour, save, sink, spend, take, throw
+drum: beat, bone, go
+dumb: dim, slow
+eagle: hit
+early: old, quickly, young
+earth: hide, world
+eat: breakfast, burn, crop, down, drain, drop, fill, lunch, spend, take
+empty: change, clean, drain, hungry, leave, take, turn, white
+end: axe, break, change, close, death, funeral, go, kill, last, lift
+enter: book, follow, get, jump, save, start, take
+escape: beat, break, fly, get, leave, shake, stick
+every: all
+eyelid: lid
+face: brass, cheek, lie, meet, pit, side, turn
+fair: clean, honest, join
+fall: autumn, break, change, die, drop, flag, fly, get, go, hail, hang, light, return, shine, sink, slow, snow, spill, start, turn
+false: lie, sour, wrong
+favourite: pet
+fear: afraid, dangerous, prize, worship
+feather: get, grow, join, square
+fence: quarrel
+fill: answer, change, close, crowd, eat, flood, ink, meet, repair, take, turn, work
+flag: bag, drop, fall, sink
+flame: burn, shine
+flat: mat, straight, thin
+float: blow, go, ride, smooth, stream, try
+flood: fill
+flute: pinch
+fly: balloon, break, carry, change, desert, escape, fall, go, hit, journey, kite, lift, wing
+fog: cloud, dim, hide, thunder, wet
+fold: bend, change, close, pinch
+follow: carry, chase, choose, dog, enter, go, grow, heel, obey, stick, take, understand, use
+foot: hoof, pay, walk
+forget: drop, leave, lose
+fort: meet, room, send
+fox: beat, get, stick, throw, trick
+free: hand, loose, reach, smooth, take
+freeze: break, change, ice, turn
+fruit: bear
+fry: cook, heat, kill
+funeral: end, last
+garbage: bad, dirty
+get: beat, borrow, break, bring, change, draw, enter, escape, fall, feather, fox, go, grow, hit, leave, mother, pay, reach, riddle, rope, shore, spring, start, stick, stir, take, throw, touch, turn, understand, work
+ghost: go, touch
+gift: leave, prize
+glass: change, ice
+go: beat, blow, break, bubble, carry, change, choose, circle, crawl, creep, die, double, drag, draw, drum, end, fall, float, fly, follow, get, ghost, journey, jump, lap, last, leave, lift, live, noise, pan, plough, push, repair, return, ride, roll, round, serve, sit, slide, start, swan, take, thread, turn, walk, whistle, wind, wing, work
+gold: golden
+golden: gold
+grain: paint
+grind: chew, dance, dig, jaw, work
+grow: bald, carry, change, feather, follow, get, head, root, spring, turn, twin
+gum: change, chew, jaw
+habit: use
+hail: call, fall
+hammer: beat
+hand: free, leave, reach, take
+handle: baby, palm, sweep, touch, work, wrong
+hang: drop, fall
+hard: bad, difficult, heavy, rough, stale, tall, tight
+hawker: merchant, shopkeeper
+head: brain, corner, crab, crown, grow, lie, take, tree
+healthy: whole
+heart: meat
+heat: bake, change, fry, turn
+heavy: hard, thick
+heel: dance, dog, follow, hit, repair
+help: helper, serve, work
+helper: help
+hide: change, cloud, earth, fog, shield
+high: last, sharp
+hill: work
+hit: bat, beat, belt, brain, carry, double, eagle, fly, get, heel, hole, kick, kill, quarrel, reach, shell, slap, take, toe, touch, walk, war, wound
+hive: meet
+hole: hit, pickle
+honest: fair, true, truth
+hoof: dance, foot, walk
+hop: jump, spring
+hope: believe, promise, want
+house: building, hut
+hug: lock, meet, touch
+hunger: thirst, want
+hungry: empty
+husband: save
+hut: building, house
+I: one
+ice: cool, freeze, glass
+ink: fill
+invite: see, shake, stir, welcome
+jaw: chew, grind, gum, mouth, speak, talk, visit
+jewel: defeat
+join: close, fair, feather, knit, pair, quilt, scarf, tie, twin
+joke: clown, trick
+journey: fly, go, ride, ship
+jump: change, drop, enter, go, hop, shy, spring, start
+kick: beat, crab, dance, hit, kill, quarrel, slap, spring, war
+kill: beat, brain, defeat, down, draw, end, fry, hit, kick, quarrel, quarter, slap, war
+king: leader, owner
+kiss: touch
+kite: fly
+kitten: bear
+knit: draw, join
+labourer: porter
+lace: change, tie, wind
+ladder: break
+lamb: bear
+lap: circle, go, lick, lie, tongue
+last: close, death, end, funeral, go, high, live, sunset
+late: dead, ripe
+leader: king, owner
+leave: change, desert, empty, escape, forget, get, gift, go, hand, lose, part, reach, remember, start, throw, widow
+left: near
+lend: bring, change
+lick: answer, bat, beat, break, cream, lap, riddle, shell, tongue, understand, work
+lid: eyelid
+lie: cap, face, false, head, lap, rest, ride, sun
+lift: bubble, cabbage, call, change, chin, dig, end, fly, go, pinch, shoulder, steal, take, tower, wind
+light: bright, burn, clean, fall, loose, return, short, spark, thin, weak, white
+like: cotton, same, see, want
+live: alive, breathe, go, last, neighbour, nest, people, room, see, taste
+lock: build, hug, ride, throw
+loose: change, free, light
+lose: drop, forget, leave
+louse: worm
+low: blue, broken, down, small, under
+lunch: eat
+magic: trick
+many: more, soon, very
+map: picture
+marry: tie
+mat: change, flat
+meat: heart
+medicine: pill
+meet: answer, call, celebrate, crowd, face, fill, fort, hive, hug, scratch, see, stick, touch, visit
+melt: change, mix, try
+merchant: hawker, shopkeeper
+milk: draw
+mint: coin, mountain
+mistake: wrong
+mix: change, melt
+monkey: potter, work
+moonlight: work
+more: many, soon, very
+mother: get
+mountain: mint
+mouth: bark, jaw, read, shout, speak, swallow, talk, touch, whisper
+mud: clay, dirty
+narrow: careful, change, thin
+near: close, crowd, left, push, warm
+need: ask, cry, draw, take, want
+neighbour: live
+nest: live
+next: close
+noise: go, noisy, voice
+noisy: noise, voice
+now: today
+number: page, turn
+obey: follow, speak, talk, thank
+old: early, sunset, yellow
+one: i, same
+only: alone
+owner: king, leader
+page: number, work
+pain: try
+paint: grain
+pair: join, ride, serve, twin
+palm: handle, touch
+pan: bowl, go
+part: break, change, leave, start, tear, voice
+pay: bear, drop, foot, get, repair, return, spend, stomach, think
+peace: quiet, silence
+peach: break, spill, talk
+pearl: bone, drop
+people: live
+pet: favourite
+pickle: hole
+picture: map, see, understand
+pill: medicine
+pillow: rest
+pinch: cabbage, crop, flute, fold, lift, steal, touch
+pit: face, take
+plough: go, turn
+pluck: draw, roll, steal, tear
+plum: clean
+poor: bad, short
+porter: carry, labourer
+potter: busy, monkey, work
+pour: crowd, drop, spill, stream
+price: costly
+prize: fear, gift, see
+promise: call, hope, read
+purse: bag, round
+push: crowd, go, near, reach, sell
+quarrel: beat, fence, hit, kick, kill, slap, war
+quarter: draw, kill
+quickly: early
+quiet: peace, silence, smooth
+quilt: join, sew
+railway track: road, street
+reach: free, get, hand, hit, leave, push, touch
+read: call, mouth, promise, see, speak, take, talk, understand
+ready: change, cook, crop, ripe, work
+remember: leave, think
+repair: fill, go, heel, pay
+rest: blow, break, breathe, lie, pillow, sit, sleep
+return: answer, bring, carry, fall, go, light, pay, take, turn
+rice: sieve
+riddle: beat, get, lick, sieve, stick, work
+ride: boat, float, go, journey, lie, lock, pair, sit, thumb
+ripe: late, ready
+road: railway track, street
+roast: cook
+rock: roll, shake
+roll: boil, bowl, change, go, pluck, rock, shake, steal, swan, turn, wave, wind, work
+roof: cap
+room: fort, live
+root: beginning, dig, grow, stem
+rope: circle, get, tie
+rotten: bad, stale
+rough: broken, difficult, hard
+round: around, beat, change, circle, claw, go, purse, shout, turn
+sad: bad, sorrow, sorry
+salt: sharp
+salty: tasty
+same: like, one, very
+sand: smooth
+save: book, drop, enter, husband, spend
+scarf: join
+scratch: bread, cabbage, claw, meet, start, touch
+see: believe, call, candle, date, invite, like, live, meet, picture, prize, read, take, think, understand, visit
+seed: bear, sow, spill, take
+sell: change, push
+send: air, blow, fort, ship, throw, turn
+sentence: time
+serve: answer, go, help, pair, sit, spend, work
+sew: quilt
+shake: change, escape, invite, rock, roll, stir, tickle
+sharp: high, salt
+shell: bat, beat, cream, defeat, hit, lick, shield, take
+shield: hide, shell
+shine: burn, fall, flame, smooth
+ship: journey, send
+shopkeeper: hawker, merchant
+shore: get
+short: close, dead, light, poor, thick
+shoulder: carry, lift
+shout: call, cry, mouth, round, speak, talk, thunder
+shy: jump, start, throw
+side: face
+sieve: choose, rice, riddle, take
+silence: peace, quiet
+sink: break, drop, fall, flag
+sit: go, rest, ride, serve
+slap: beat, hit, kick, kill, quarrel, war
+sleep: rest
+slide: go
+slow: dim, dumb, fall, slowly
+slowly: slow
+small: baby, low, young
+smell: wind
+smoke: take
+smooth: float, free, quiet, sand, shine
+snow: blow, fall
+soap: clean
+soldier: spend
+soon: many, more, very
+sorrow: sad
+sorry: bad, blue, sad
+sour: false, tasty, turn, work
+sow: seed
+spade: dig
+spark: light
+speak: bark, cheek, jaw, mouth, obey, read, shout, swallow, talk, thank, whisper
+spend: blow, drop, eat, pay, save, serve, soldier, summer
+spicy: blue, tasty
+spill: fall, peach, pour, seed, talk
+spoon: take
+spring: break, get, grow, hop, jump, kick
+square: feather, straight
+stale: bad, cold, hard, rotten
+start: beginning, bud, enter, fall, get, go, jump, leave, part, scratch, shy
+steal: bag, cabbage, lift, pinch, pluck, roll, take
+stem: bow, root, take
+stick: beat, escape, follow, fox, get, meet, riddle, throw, touch
+stir: blow, get, invite, shake, tickle, touch, work
+stomach: bear, pay, swallow
+straight: flat, square, true
+stream: blow, crowd, float, pour
+street: railway track, road
+summer: spend
+sun: lie, sunday
+Sunday: sun
+sunset: last, old
+swallow: bear, believe, mouth, speak, stomach, take, talk
+swan: go, roll, sweep, take
+sweep: broom, clean, drag, handle, swan, wipe
+table: call
+take: ask, bear, bone, borrow, bring, carry, change, choose, clean, cream, dig, draw, drop, eat, empty, enter, fill, follow, free, get, go, hand, head, hit, lift, need, pit, read, return, see, seed, shell, sieve, smoke, spoon, steal, stem, swallow, swan, taste, throw, touch, try, turn, use, welcome, work
+talk: bark, break, cheek, jaw, mouth, obey, peach, read, shout, speak, spill, swallow, teach, thank, whisper
+tall: difficult, hard
+taste: live, take, try
+tasty: salty, sour, spicy
+teach: talk
+tear: cry, part, pluck
+thank: obey, speak, talk
+thick: close, heavy, short
+thin: draw, flat, light, narrow, turn, weak
+think: believe, change, pay, remember, see
+thirst: hunger, want
+thread: draw, go, wind
+throw: beat, drop, fox, get, leave, lock, send, shy, stick, take, turn, work
+thumb: ride, touch
+thunder: cloud, dim, fog, shout, wet
+tickle: shake, stir
+tie: draw, join, lace, marry, rope
+tight: close, difficult, hard, wet
+time: clock, sentence
+tired: beat, dead
+today: now
+toe: hit, touch, walk
+tongue: lap, lick
+touch: change, get, ghost, handle, hit, hug, kiss, meet, mouth, palm, pinch, reach, scratch, stick, stir, take, thumb, toe, understand, work
+tower: lift
+tree: chase, corner, dog, head
+trick: fox, joke, magic
+true: honest, straight, truth
+truth: honest, true
+try: float, melt, pain, take, taste
+turn: age, bald, bend, boil, break, burn, change, close, cool, corner, die, empty, face, fall, fill, freeze, get, go, grow, heat, number, plough, return, roll, round, send, sour, take, thin, throw, work, wound
+twin: bear, grow, join, pair
+under: below, low
+understand: believe, dig, follow, get, lick, picture, read, see, touch, work
+use: blow, follow, habit, take, work
+very: many, more, same, soon
+visit: call, jaw, meet, see
+voice: noise, noisy, part
+walk: creep, foot, go, hit, hoof, toe
+want: cry, hope, hunger, like, need, thirst
+war: beat, hit, kick, kill, quarrel, slap
+warm: change, close, near
+wave: roll
+weak: down, light, thin
+weather: brave
+welcome: invite, take
+wet: change, cloud, dim, fog, thunder, tight
+whisper: mouth, speak, talk
+whistle: go
+white: clean, empty, light
+whole: all, healthy
+widow: leave
+wild: dangerous
+wind: go, lace, lift, roll, smell, thread
+wing: fly, go
+wipe: broom, sweep
+wise: clever
+work: answer, beat, break, bring, busy, carry, claw, crop, dig, double, fill, get, go, grind, handle, help, hill, lick, monkey, moonlight, page, potter, ready, riddle, roll, serve, sour, stir, take, throw, touch, turn, understand, use
+world: earth
+worm: louse
+worship: fear
+wound: break, hit, turn
+wrestler: crawl
+wrong: false, handle, mistake
+yawn: breathe
+yellow: old
+young: early, small
